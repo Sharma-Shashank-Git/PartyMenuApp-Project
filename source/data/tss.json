@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Margherita Pizza",
+    "mealType": "Main Course",
+    "type": "VEG",
+    "description": "Classic Italian pizza with tomato sauce, mozzarella cheese, and fresh basil.",
+    "image": "https://example.com/margherita.jpg",
+    "ingredients": [
+      { "name": "Tomato Sauce", "quantity": "100g" },
+      { "name": "Mozzarella", "quantity": "150g" },
+      { "name": "Basil", "quantity": "5 leaves" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Veggie Burger",
+    "mealType": "Main Course",
+    "type": "VEG",
+    "description": "A hearty American-style veggie burger with fresh vegetables and a veggie patty.",
+    "image": "https://example.com/veggieburger.jpg",
+    "ingredients": [
+      { "name": "Bun", "quantity": "1 piece" },
+      { "name": "Lettuce", "quantity": "30g" },
+      { "name": "Tomato", "quantity": "20g" },
+      { "name": "Veggie Patty", "quantity": "1 piece" }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Sushi Roll",
+    "mealType": "Starter",
+    "type": "NON_VEG",
+    "description": "Traditional Japanese sushi roll with rice, nori, fish, and avocado.",
+    "image": "https://example.com/sushi.jpg",
+    "ingredients": [
+      { "name": "Rice", "quantity": "80g" },
+      { "name": "Nori", "quantity": "1 sheet" },
+      { "name": "Fish", "quantity": "50g" },
+      { "name": "Avocado", "quantity": "30g" }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Pasta Alfredo",
+    "mealType": "Main Course",
+    "type": "VEG",
+    "description": "Creamy Italian pasta dish with Alfredo sauce, parmesan cheese, and cream.",
+    "image": "https://example.com/alfredo.jpg",
+    "ingredients": [
+      { "name": "Pasta", "quantity": "150g" },
+      { "name": "Cream", "quantity": "100ml" },
+      { "name": "Parmesan", "quantity": "50g" }
+    ]
+  }
+]
